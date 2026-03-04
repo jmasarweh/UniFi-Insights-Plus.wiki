@@ -1,4 +1,3 @@
-# External PostgreSQL Migration Guide
 
 This guide explains how to migrate UniFi Log Insight from the embedded PostgreSQL database to an external PostgreSQL server, with focus on Docker connectivity pitfalls.
 
